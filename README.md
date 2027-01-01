@@ -12,8 +12,8 @@ Color scheme: [noctis_bordo](https://github.com/talha-akram/noctis.nvim?tab=read
 
 The completions are powered by the LSP and the snippets are provided by `friendly-snippets`. Additionally custom snippets can be added under `snippets/${FILE_TYPE}.json`which will get loaded automatically and become available for that file type. The snippets are defined using the LSP snippet definition format and will override any matching snippet from `friendly-snippets`.
 
-### Fast minimal picker using [mini.pick](https://github.com/echasnovski/mini.pick):
-Anvil uses [mini.pick](https://github.com/echasnovski/mini.pick) as the default fuzzy finder and general purpose list picker.
+### Fast minimal picker using [mini.pick](https://github.com/nvim-mini/mini.pick):
+Anvil uses [mini.pick](https://github.com/nvim-mini/mini.pick) as the default fuzzy finder and general purpose list picker.
 
 ![completion preview](https://github.com/user-attachments/assets/978b0aca-2dba-4fb8-85fc-f193cb246a8f)
 
